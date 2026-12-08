@@ -1,0 +1,3 @@
+# Pulso / design
+
+A dark, instrument-like workspace with a vivid green heartbeat. Desktop shell: fixed-width sidebar, top utility rail, then one editorial content canvas. Android uses the same priorities with touch-friendly bottom navigation. Near-black #101211, elevated #171a18, lines #2a302b, primary #a3f575, muted #959f97, cream text #f0f2ee. Space Grotesk titles, Manrope body and compact body, uppercase tracking for labels. A photo-backed assistant field leads, with row-based agenda and integrations underneath. Use pips and halos to denote system state, never to imply a connector is live in demo. Buttons use consistent borders, 11–15px radius, hover/focus feedback. Respect reduced motion. Dates and labels in Brazilian Portuguese.
